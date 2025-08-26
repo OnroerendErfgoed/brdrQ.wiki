@@ -1,4 +1,4 @@
-# Documentation of QGIS Python Script: AutoUpdateBorders
+AutoUpdateBorders (QGIS Python Script)
 
 <img src="figures/autoupdateborders.png" width="50%" />
 
