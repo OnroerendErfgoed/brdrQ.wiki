@@ -1,4 +1,4 @@
-# Documentation of QGIS Python Script: Autocorrectborders
+# Autocorrectborders (QGIS Python Script)
 <img src="https://github.com/OnroerendErfgoed/brdrQ/blob/main/docs/figures/autocorrectborders.png" width="50%" />
 
 ## Description
