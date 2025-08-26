@@ -1,5 +1,5 @@
 # Documentation of QGIS Python Script: Autocorrectborders
-<img src="figures/autocorrectborders.png" width="50%" />
+<img src="https://github.com/OnroerendErfgoed/brdrQ/blob/main/docs/figures/autocorrectborders.png" width="50%" />
 
 ## Description
 The processing algorithm, named **Autocorrectborders**, is developed to automatically adjust thematic boundaries to reference boundaries. It searches for relevant overlap between thematic boundaries and reference boundaries, and creates a resulting boundary based on the relevant overlapping areas.
