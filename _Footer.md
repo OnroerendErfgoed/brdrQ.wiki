@@ -1,1 +1,1 @@
-brdrQ
+For the current brdrQ-documentation, visit: [brdrQ-documentation](https://github.com/OnroerendErfgoed/brdrQ/tree/main/docs)
